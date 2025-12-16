@@ -1,0 +1,177 @@
+📌 TEXNIK TOPSHIRIQ (TZ)
+1. Loyiha nomi
+
+Ijtimoiy tarmoqlardan video va audio yuklab beruvchi Telegram bot
+
+2. Loyiha maqsadi
+
+Foydalanuvchilarga Telegram bot orqali ijtimoiy tarmoqlar
+(YouTube, Instagram, TikTok va boshqalar) dan video va audio fayllarni havola (link) orqali tez, qulay v
+a turli formatlarda yuklab olish imkoniyatini yaratish.
+
+3. Botning asosiy funksional imkoniyatlari
+3.1. Foydalanuvchini ro‘yxatdan o‘tkazish
+
+Bot ishga tushganda foydalanuvchi:
+
+📱 Telefon raqami orqali majburiy ro‘yxatdan o‘tadi
+
+Ro‘yxatdan o‘tishda quyidagi ma’lumotlar saqlanadi:
+
+Telegram ID
+
+Ism (username bo‘lsa)
+
+Telefon raqam
+
+Ro‘yxatdan o‘tgan sana
+
+3.2. Video va audio yuklab olish (asosiy funksiya)
+🔗 Havola orqali yuklab olish
+
+Foydalanuvchi botga:
+
+YouTube
+
+Instagram
+
+TikTok
+
+Facebook (agar texnik imkon bo‘lsa)
+kabi platformalardan video link yuboradi.
+
+⚙️ Botning ishlash ketma-ketligi:
+
+Foydalanuvchi video linkni yuboradi
+
+Bot havolani tekshiradi (valid / invalid)
+
+Video haqida qisqacha ma’lumot chiqaradi:
+
+Video nomi
+
+Davomiyligi
+
+Platforma nomi
+
+Bot format tanlash tugmalarini chiqaradi
+
+3.3. Yuklab olish formatlari
+🎥 Video formatlar:
+
+MP4 – 180p
+
+MP4 – 480p
+
+MP4 – 720p
+
+🎵 Audio formatlar:
+
+MP3
+
+OGG
+
+📌 Foydalanuvchi qaysi tugmani bossa, bot shu formatda video yoki audio faylni tayyorlab yuboradi.
+
+3.4. Tugmalar (Inline Buttonlar)
+
+Har bir format uchun alohida tugma bo‘ladi:
+
+🎬 MP4 180p
+
+🎬 MP4 480p
+
+🎬 MP4 720p
+
+🎧 MP3
+
+🎧 OGG
+
+4. ADMIN PANEL funksiyalari
+4.1. Admin panelga kirish
+
+Faqat ADMIN ID orqali kirish mumkin
+
+Oddiy foydalanuvchilar admin panelni ko‘ra olmaydi
+
+4.2. Admin panel imkoniyatlari
+📊 Statistika:
+
+Umumiy foydalanuvchilar soni
+
+Bugungi yangi foydalanuvchilar
+
+Yuklab olingan videolar soni
+
+Yuklab olingan audiolar soni
+
+👥 Foydalanuvchilar:
+
+Ro‘yxatdan o‘tgan foydalanuvchilar ro‘yxati
+
+Telefon raqamlar
+
+Oxirgi faollik vaqti
+
+📢 Xabar yuborish (Broadcast):
+
+Admin barcha foydalanuvchilarga xabar yubora oladi
+
+🚫 Bloklash:
+
+Foydalanuvchini botdan bloklash / ochish
+
+5. Qo‘shimcha talablar
+⚠️ Cheklovlar:
+
+Bir foydalanuvchi uchun:
+
+Kunlik yuklab olish limiti (masalan: 10 ta)
+
+Juda uzun videolar uchun ogohlantirish
+
+🛡 Xavfsizlik:
+
+Telefon raqami maxfiy saqlanadi
+
+Spam va botlardan himoya
+
+Noto‘g‘ri link yuborilganda xatolik xabari
+
+6. Texnologiyalar (tavsiya etiladi)
+
+Backend: Python
+
+Framework: python-telegram-bot yoki aiogram
+
+Video yuklash: yt-dlp
+
+Ma’lumotlar bazasi: SQLite / PostgreSQL
+
+Server: Linux (VPS)
+
+7. Bot ishlash algoritmi (qisqacha)
+
+/start → telefon raqamni so‘rash
+
+Foydalanuvchi link yuboradi
+
+Bot format tanlash tugmalarini chiqaradi
+
+Foydalanuvchi formatni tanlaydi
+
+Bot faylni tayyorlab yuboradi
+
+Statistika yangilanadi
+
+Agar xohlasang, keyingi bosqichda:
+
+✅ Use Case diagramma
+
+✅ Bot oqim sxemasi
+
+✅ Database strukturasi
+
+✅ To‘liq Python (aiogram) kodi
+
+✅ Admin panel komandalar ro‘yxati

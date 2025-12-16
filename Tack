@@ -1,0 +1,177 @@
+🚀 TELEGRAM VIDEO/AUDIO DOWNLOAD BOT
+ANIQ YO‘L XARITASI + MODEL
+1️⃣ UMUMIY ARXITEKTURA (MODEL)
+Telegram User
+     │
+     ▼
+Telegram Bot (Aiogram)
+     │
+     ├── Auth (Telefon raqam)
+     │
+     ├── Link Parser
+     │
+     ├── Format Selector (Inline buttons)
+     │
+     ├── Downloader (yt-dlp)
+     │
+     ├── File Converter (ffmpeg)
+     │
+     ├── Sender (Telegram API)
+     │
+     └── Admin Panel
+           ├─ Statistika
+           ├─ Userlar
+           └─ Broadcast
+
+2️⃣ TEXNOLOGIYA STACK (ANIQ)
+Qism	Texnologiya
+Bot	Python 3.11+
+Framework	aiogram 3.x
+Download	yt-dlp
+Convert	ffmpeg
+DB	PostgreSQL (boshlanishda SQLite ham bo‘ladi)
+Server	Ubuntu VPS
+Storage	Server disk + vaqtinchalik cache
+Admin	Telegram ichida (panel emas, komandalar)
+3️⃣ MA’LUMOTLAR BAZASI MODELI (DB MODEL)
+👤 users
+id (PK)
+telegram_id
+username
+full_name
+phone_number
+is_blocked
+created_at
+last_active
+
+📥 downloads
+id (PK)
+user_id (FK)
+platform
+url
+format
+quality
+file_type (video/audio)
+created_at
+
+📊 stats
+id (PK)
+total_users
+total_downloads
+total_videos
+total_audios
+
+4️⃣ BOT FLOW (ANIQ KETMA-KETLIK)
+🔹 1. /start
+
+Telefon raqam so‘raladi
+
+Bazaga yoziladi
+
+“Link yuboring” degan xabar chiqadi
+
+🔹 2. LINK YUBORISH
+
+Foydalanuvchi:
+
+https://youtube.com/...
+
+
+Bot:
+
+Linkni tekshiradi
+
+Platformani aniqlaydi
+
+Video info oladi
+
+Tugmalar chiqaradi
+
+🔹 3. FORMAT TANLASH
+
+Inline tugmalar:
+
+🎬 MP4 180p
+🎬 MP4 480p
+🎬 MP4 720p
+🎧 MP3
+🎧 OGG
+
+🔹 4. YUKLAB BERISH
+
+yt-dlp orqali yuklab oladi
+
+Kerak bo‘lsa ffmpeg bilan convert
+
+Telegramga yuboradi
+
+DB ga yozadi
+
+5️⃣ PAPKA STRUKTURASI (IDEAL)
+bot/
+├── main.py
+├── config.py
+├── database/
+│   ├── db.py
+│   ├── models.py
+│   └── crud.py
+├── handlers/
+│   ├── start.py
+│   ├── auth.py
+│   ├── downloader.py
+│   ├── buttons.py
+│   └── admin.py
+├── services/
+│   ├── yt_service.py
+│   ├── convert.py
+│   └── limits.py
+├── utils/
+│   ├── validators.py
+│   └── keyboards.py
+├── middlewares/
+│   └── auth.py
+├── downloads/
+└── requirements.txt
+
+6️⃣ BOSQICHMA-BOSQICH TASKLAR (REAL PLAN)
+🔹 BOSQICH 1 — BOT SKELETI (1 KUN)
+
+✅ Aiogram o‘rnatish
+✅ /start komandasi
+✅ Telefon raqam olish
+✅ User DB ga yozish
+
+🔹 BOSQICH 2 — LINKNI QABUL QILISH (1 KUN)
+
+✅ Link validatsiya
+✅ Platformani aniqlash
+✅ Video info olish
+
+🔹 BOSQICH 3 — FORMAT TUGMALARI (1 KUN)
+
+✅ Inline buttons
+✅ Callback handler
+✅ Format saqlash
+
+🔹 BOSQICH 4 — YUKLAB BERISH (2 KUN)
+
+✅ yt-dlp integratsiya
+✅ ffmpeg convert
+✅ Telegramga jo‘natish
+
+🔹 BOSQICH 5 — ADMIN PANEL (1 KUN)
+
+✅ /admin
+✅ Statistika
+✅ Broadcast
+✅ Block / unblock
+
+7️⃣ XAVFSIZLIK VA LIMITLAR
+
+Kuniga 10 ta download
+
+1 foydalanuvchi = 1 jarayon
+
+20 daqiqadan uzun video — ogohlantirish
+
+Noto‘g‘ri link → error message
